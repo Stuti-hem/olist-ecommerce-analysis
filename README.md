@@ -8,6 +8,6 @@ Python and Pandas analysis of the Brazilian E-Commerce (Olist) dataset covering 
 3. **Cohort Retention (`03_cohort_retention.py`):** Measures overall repeat purchase rate (3.00% across 93,358 `customer_unique_id`s), monthly retention, and 90-day / 180-day repeat rates while accounting for right-censored recent cohorts.
 
 ## How to Run Locally
-1. wnload the 9 Olist CSV files from Kaggle and place them in your local working folder (ignored by Git via `.gitignore`).
+1. Download the 9 Olist CSV files from Kaggle and place them in your local working folder (ignored by Git via `.gitignore`).
 2. Activate your virtual environment (`source venv/bin/activate`) and ensure `pandas`, `numpy`, `matplotlib`, `seaborn`, and `plotly` are installed.
 3. Run `python 01_prepare_data.py`, `python 02_monthly_trends.py`, and `python 03_cohort_retention.py`.
