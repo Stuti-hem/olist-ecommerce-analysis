@@ -1,8 +1,0 @@
-# Olist Dataset Analysis Rules
-- Raw CSV files are located in ~/Downloads/archive (1)/ (also accessible from the workspace root if opened there).
-- Customer Identity: ALWAYS use customer_unique_id (from olist_customers_dataset.csv) for cohort analysis, repeat purchase rates, and LTV. Never use customer_id for retention metrics.
-- Order Status: Filter olist_orders_dataset.csv to order_status == 'delivered' for revenue and LTV unless analyzing cancellations.
-- Revenue Definition: Calculate item-level revenue using price (and optionally freight_value, clearly separated) from olist_order_items_dataset.csv when breaking down by product category, since olist_order_payments_dataset.csv is at the order level and causes row duplication if joined directly to items.
-- Category Names: Always left-join olist_products_dataset.csv with product_category_name_translation.csv to use English category names (product_category_name_english).
-- Timestamps: Parse order_purchase_timestamp as datetime and extract YYYY-MM period cohorts.
-- Output all summary tables as CSVs in ./outputs/ and save high-res charts in ./charts/.
